@@ -12,7 +12,7 @@ local ValidKeys = {
     "DSNPLO HUB ☯continue"
 }
 
-local TargetScriptURL = "https://raw.githubusercontent.com/hacker0030mp/yin-ying-hub/refs/heads/main/Does/Addons/information/Script/community/DSNPLO_Horizontal_AZ_BlinkStatus.lua"
+local TargetScriptURL = "https://raw.githubusercontent.com/hacker0030mp/Ocean-of-Happiness-X-DSNPLO-HUB.net/refs/heads/main/code/Script/All/Lua/DSNPLO_HUB_true.lua"
 
 -- สร้าง ScreenGui
 local ScreenGui = Instance.new("ScreenGui")
