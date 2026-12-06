@@ -9,10 +9,6 @@ end
 
 -- รายการคีย์ที่ใช้งานได้ทั้งหมด
 local ValidKeys = {
-    "Ocean of Happiness",
-    "Amusement Park of Death",
-    "Who has no sense of time?",
-    "They will die within a few days.",
     "DSNPLO HUB ☯continue"
 }
 
