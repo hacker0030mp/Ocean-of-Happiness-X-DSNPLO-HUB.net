@@ -27,9 +27,9 @@ local ScriptRegistry = {}
 
 do
     -- === โซน A (A1 - A100) ===
-    local A1 = "https://raw.githubusercontent.com/hacker0030mp/Ocean-of-Happiness-X-DSNPLO-HUB.net/refs/heads/main/code/Script/All/Lua/Delta_Ability_Hub_true.lua"
+    local A1 = ""
     local A2 = "https://raw.githubusercontent.com/hacker0030mp/yin-ying-hub/refs/heads/main/Does/Addons/information/Script/community/DSNPLO%20HUB%20%26%20Rayfield%20Combined%20Script%2C%20true.lua"
-    local A3 = ""
+    local A3 = "https://raw.githubusercontent.com/hacker0030mp/Ocean-of-Happiness-X-DSNPLO-HUB.net/refs/heads/main/code/Script/All/Lua/Delta_Ability_Hub.lua"
     local A4 = ""
     local A5 = ""
     local A6 = ""
