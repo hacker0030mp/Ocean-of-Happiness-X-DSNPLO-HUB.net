@@ -1,6 +1,7 @@
 -- =====================================================================
--- DELTA BOOMBOX HUB (SINGLE FILE SCRIPT - .TXT)
+-- DELTA BOOMBOX HUB by DSNPLO HUB x VORTEX DELTA HUB
 -- รวม 6 หมวดหมู่ + Boombox 3D + เพลย์ลิสต์ + ระบบซิงก์เพลงในเซิร์ฟเวอร์
+-- ปรับปรุงการตรวจจับจบเพลงสำหรับโหมดวนซ้ำตลอด (Loop All)
 -- =====================================================================
 
 local Players = game:GetService("Players")
@@ -969,21 +970,36 @@ btnHideGui.MouseButton1Click:Connect(function()
 	mainFrame.Visible = false
 end)
 
+local lastSongEnded = false
+
 RunService.Heartbeat:Connect(function()
-	if not mainFrame.Visible then return end
 	if boomboxSound then
-		mainTime.Text = "เวลา: " .. formatTime(boomboxSound.TimePosition) .. " / " .. formatTime(boomboxSound.TimeLength)
-		if boomboxSound.TimeLength > 0 and boomboxSound.TimePosition >= boomboxSound.TimeLength - 0.1 and not boomboxSound.Looped then
-			if IsCustomId then
-				if LoopMode == "All" then
-					playCustomFromBox()
+		if mainFrame.Visible then
+			mainTime.Text = "เวลา: " .. formatTime(boomboxSound.TimePosition) .. " / " .. formatTime(boomboxSound.TimeLength)
+		end
+
+		local finishedByTime = (boomboxSound.TimeLength > 0) and (boomboxSound.TimePosition >= boomboxSound.TimeLength - 0.15)
+		local finishedByState = (boomboxSound.SoundId ~= "") and (not boomboxSound.IsPlaying) and (boomboxSound.TimePosition > 0.5)
+
+		if (finishedByTime or finishedByState) and not boomboxSound.Looped then
+			if not lastSongEnded then
+				lastSongEnded = true
+				if IsCustomId then
+					if LoopMode == "All" then
+						playCustomFromBox()
+					end
+				elseif LoopMode == "All" or ShuffleEnabled or CurrentIndex < #PlaylistOrder then
+					playIndex(getNextIndex(1))
 				end
-			elseif LoopMode == "All" or ShuffleEnabled or CurrentIndex < #PlaylistOrder then
-				playIndex(getNextIndex(1))
 			end
+		else
+			lastSongEnded = false
 		end
 	else
-		mainTime.Text = "เวลา: 00:00 / 00:00"
+		lastSongEnded = false
+		if mainFrame.Visible then
+			mainTime.Text = "เวลา: 00:00 / 00:00"
+		end
 	end
 end)
 
