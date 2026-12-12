@@ -31,7 +31,7 @@ do
     local A2 = "https://raw.githubusercontent.com/hacker0030mp/yin-ying-hub/refs/heads/main/Does/Addons/information/Script/community/DSNPLO%20HUB%20%26%20Rayfield%20Combined%20Script%2C%20true.lua"
     local A3 = "https://raw.githubusercontent.com/hacker0030mp/Ocean-of-Happiness-X-DSNPLO-HUB.net/refs/heads/main/code/Script/All/Lua/Delta_Ability_Hub.lua"
     local A4 = "https://raw.githubusercontent.com/hacker0030mp/Ocean-of-Happiness-X-DSNPLO-HUB.net/refs/heads/main/code/Script/All/Lua/Delta_Boombox_Hub_Script.lua"
-    local A5 = ""
+    local A5 = "https://raw.githubusercontent.com/hacker0030mp/STAR_CUP_DSNPLO_HUB.net/refs/heads/main/All/Scripts/dev/Docs/main/Raw/Windows/Download/On/Make/Scvc/Scv/DSNPLO%20HUB%20Delta%20Loader.txt"
     local A6 = ""
     local A7 = ""
     local A8 = ""
