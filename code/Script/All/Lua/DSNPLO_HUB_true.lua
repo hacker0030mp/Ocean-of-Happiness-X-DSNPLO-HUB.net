@@ -34,7 +34,7 @@ do
     local A5 = "https://raw.githubusercontent.com/hacker0030mp/STAR_CUP_DSNPLO_HUB.net/refs/heads/main/All/Scripts/dev/Docs/main/Raw/Windows/Download/On/Make/Scvc/Scv/DSNPLO%20HUB%20Delta%20Loader.lua"
     local A6 = "https://raw.githubusercontent.com/hacker0030mp/STAR_CUP_DSNPLO_HUB.net/refs/heads/main/All/Scripts/dev/Docs/main/Raw/Windows/Pin/Scrop/Docs/Download/info/Definitely/Anomaly%20Ui%20Hub%2012tabs.txt"
     local A7 = "https://raw.githubusercontent.com/hacker0030mp/STAR_CUP_DSNPLO_HUB.net/refs/heads/main/All/Scripts/dev/Docs/main/Raw/Windows/Pin/Scrop/Docs/Download/info/Definitely/dodge_gui.lua.txt"
-    local A8 = ""
+    local A8 = "https://raw.githubusercontent.com/hacker0030mp/STAR_CUP_DSNPLO_HUB.net/refs/heads/main/All/Scripts/dev/Docs/main/Raw/Windows/Pin/Scrop/Docs/Download/info/DSNPLO_VORTEX_HUB%20(All-in-One).lua"
     local A9 = ""
     local A10 = ""
     local A11 = ""
